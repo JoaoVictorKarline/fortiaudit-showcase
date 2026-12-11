@@ -78,7 +78,7 @@ Python 3.10+ · FastAPI · SQLite · python-docx · matplotlib · vanilla JavaSc
 
 ## Author
 
-**João Victor Knob** — Network Security Engineer (Fortinet NSE 4) · FortiGate · SD-WAN · IPsec VPN · SIEM
+**João Victor Knob** — Network Security Analyst (Fortinet NSE 4) · FortiGate · SD-WAN · IPsec VPN · SIEM
 
 ---
 
